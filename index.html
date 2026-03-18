@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="sk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>David Vendžúr | Vizitka</title>
+
+<style>
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background: linear-gradient(135deg, #020617, #0f172a, #1e293b);
+  color: white;
+  overflow-x: hidden;
+}
+
+.container {
+  width: 90%;
+  max-width: 1000px;
+  margin: auto;
+}
+
+header {
+  padding: 20px 0;
+  border-bottom: 1px solid #334155;
+}
+
+nav {
+  display: flex;
+  justify-content: space-between;
+}
+
+nav a {
+  color: #94a3b8;
+  margin-left: 15px;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+nav a:hover {
+  color: #38bdf8;
+}
+
+.hero {
+  padding: 60px 0;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+  animation: fadeIn 1s ease-in;
+}
+
+.card {
+  background: rgba(30,41,59,0.6);
+  padding: 25px;
+  border-radius: 20px;
+  border: 1px solid rgba(255,255,255,0.1);
+  backdrop-filter: blur(15px);
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 15px 30px rgba(56,189,248,0.3);
+}
+
+h1 {
+  font-size: 2.5rem;
+}
+
+.btn {
+  display: inline-block;
+  margin-top: 15px;
+  padding: 10px 15px;
+  background: linear-gradient(135deg,#38bdf8,#0ea5e9);
+  color: black;
+  border-radius: 10px;
+  font-weight: bold;
+}
+
+.skills {
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+  gap: 10px;
+}
+
+.skill {
+  background: #334155;
+  padding: 12px;
+  border-radius: 12px;
+  text-align: center;
+  transition: 0.3s;
+}
+
+.skill:hover {
+  background: linear-gradient(135deg,#38bdf8,#0ea5e9);
+  color: black;
+}
+
+.contact-icons {
+  display: flex;
+  gap: 20px;
+  margin-top: 20px;
+  font-size: 1.8rem;
+}
+
+.contact-icons a {
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.contact-icons a:hover {
+  transform: scale(1.3);
+}
+
+/* Fade animation */
+@keyframes fadeIn {
+  from {opacity: 0; transform: translateY(20px);}
+  to {opacity: 1; transform: translateY(0);}
+}
+
+footer {
+  text-align: center;
+  padding: 30px;
+  color: #94a3b8;
+}
+
+@media(max-width:800px){
+  .hero { grid-template-columns: 1fr; }
+  .skills { grid-template-columns: 1fr; }
+}
+</style>
+
+</head>
+<body>
+
+<header class="container">
+  <nav>
+    <strong>David Vendžúr</strong>
+    <div>
+      <a href="#about">O mne</a>
+      <a href="#skills">Zručnosti</a>
+      <a href="#contact">Kontakt</a>
+    </div>
+  </nav>
+</header>
+
+<section class="hero container">
+  <div class="card">
+    <h1>David Vendžúr</h1>
+    <p>
+      Zaujímam sa o programovanie v jazyku Python, 3D tlač a grafické úpravy.
+      Rád skúšam nové veci, experimentujem a učím sa rýchlo.
+    </p>
+    <a href="#contact" class="btn">Kontaktuj ma</a>
+  </div>
+
+  <div class="card">
+    <h2>Info</h2>
+    <p>📍 Gen. M. R. Štefánika 2, 911 01 Trenčín, Slovensko</p>
+    <p>💻 Python / 3D tlač / Grafika</p>
+  </div>
+</section>
+
+<section id="about" class="container">
+  <div class="card">
+    <h2>O mne</h2>
+    <p>
+      Som David Vendžúr a zaujímam sa o moderné technológie. 
+      Programujem v Pythone, pracujem s 3D tlačou a venujem sa digitálnej grafike.
+      Neustále sa snažím zlepšovať.
+    </p>
+  </div>
+</section>
+
+<section id="skills" class="container">
+  <div class="card">
+    <h2>Zručnosti</h2>
+    <div class="skills">
+      <div class="skill">💻 Programovanie</div>
+      <div class="skill">🖨️ 3D tlač</div>
+      <div class="skill">🎨 Grafika</div>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="container">
+  <div class="card">
+    <h2>Kontakt</h2>
+
+    <div class="contact-icons">
+      <a href="tel:+421900000000" title="Telefon">📞</a>
+      <a href="mailto:davidvendzur525@gmail.com" title="Email">📧</a>
+      <a href="https://www.instagram.com/_david.vendzur_/" target="_blank">📷</a>
+      <a href="https://www.facebook.com/profile.php?id=100008619131804&locale=sk_SK" target="_blank">📘</a>
+    </div>
+
+    <p style="margin-top:15px; color:#94a3b8;">
+      Klikni na ikony pre kontakt
+    </p>
+  </div>
+</section>
+
+<footer>
+  © 2026 David Vendžúr
+</footer>
+
+</body>
+</html>
